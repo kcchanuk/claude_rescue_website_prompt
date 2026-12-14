@@ -1,0 +1,11 @@
+My website https://URL/ was running on an outdated Wordpress and is now hacked.  This path is the English version of the website which can no longer be accessed.  I also have the Japanese version at https://URL/ja/ and Chinese version at: https://URL/zh/ which have luckily avoided being hacked.  I want you to do this:
+
+1. Crawl the Japanse version of the website, convert it to HTML, CSS, JS files and save them under the folder "ja".
+2. Crawl the Chinese version of the website, convert it to HTML, CSS, JS files and save them under the folder "zh".
+3. For above files, also prepare .htaccess files with rewrite rules so that the URL routes are the same as now.
+4. Do not worry about the server side code for any contact form.
+5. Do some SEO based on the content of each page.
+6. Use modern HTML, CSS, JS technologies like Tailwind if needed.
+7. No need to check if any external link is active or not.
+8. At the root level folder, translate the Chinese version of the website into English and have the same set of files and routes there but at root level.  This is just like remaking the English version of the website.  Remember to do the .htaccess file too.
+9. On completion, put all files and folders into a zip file.  I will then perform testing myself.
